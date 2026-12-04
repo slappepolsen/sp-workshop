@@ -13,9 +13,7 @@ SP Workshop runs on **macOS**, **Windows**, and **Linux**. The most reliable way
 
 ---
 
-## Run from source (recommended)
-
-This is the most reliable way to run the app.
+## Setting it up
 
 ### Step 1: Get the source code
 
@@ -53,56 +51,9 @@ Ensure **FFmpeg** and **Python 3.12** are available before running; the app may 
 
 ---
 
-## Pre-built app (experimental)
-
-Ready-made builds are easier to try but **may not run on every machine**. If you have trouble, use **Run from source** above.
-
-> Note: Pre-built app releases are not a priority for this project. In many cases, the source code works perfectly while the packaged application introduces a completely different set of problems to troubleshoot and maintain. Because of that additional overhead, most releases are published as source code only. Pre-built packages are provided occasionally when time permits.
-
-### Get the build
-
-1. Open [GitHub Releases](https://github.com/slappepolsen/sp-workshop/releases).
-2. Choose the newest release.
-3. Under **Assets**, download the file for your system:
-
-| Your computer | File name under **Assets** |
-|---------------|----------------------------|
-| **macOS Apple Silicon (M1/M2/M3/M4)** | **`SP_Workshop-macOS-ARM64.dmg`** |
-| **macOS Intel (x64)** | **`SP_Workshop-macOS-x64.dmg`** |
-| **Windows x64** | **`SP_Workshop-Windows-x64.zip`** |
-| **Windows ARM64** | **`SP_Workshop-Windows-ARM64.zip`** |
-| **Linux x64** | **`SP_Workshop-Linux-x64.tar.gz`** |
-
-### macOS
-
-Open the **`.dmg`** for your CPU, drag **`SP_Workshop.app`** to **Applications** (or run it from the disk image). ARM64 and Intel builds are not interchangeable.
-
-**Gatekeeper** may warn the first time: Control-click (or right-click) the app → **Open**, or **System Settings → Privacy & Security → Open Anyway**.
-
-### Windows
-
-Unzip **`SP_Workshop-Windows-x64.zip`** or **`SP_Workshop-Windows-ARM64.zip`** (match your PC architecture), then run **`SP_Workshop.exe`**.
-
-**SmartScreen** may block unsigned downloads: **More info** → **Run anyway** if you trust the release.
-
-### Linux (x64)
-
-Example:
-
-```bash
-tar -xzf SP_Workshop-Linux-x64.tar.gz
-./SP_Workshop
-```
-
-If needed: `chmod +x SP_Workshop`.
-
-> **Note:** The **Windows ARM64** build uses GitHub’s **`windows-11-arm`** runner, which is aimed at **public** repositories. **Private forks** may need to drop that matrix job or use a self-hosted ARM64 runner to produce ARM64 Windows assets.
-
----
-
 ## Optional download tools
 
-The app runs **without** these unless you use a workflow that needs them (for example certain stream downloads). When you do, install and add to **PATH**, or set the path in the app’s settings.
+The app runs **without** these tools below unless you use a workflow that needs them (for example certain stream downloads). When you do, install and add to **PATH**, or set the path in the app’s settings.
 
 - **[N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE/releases)** (optional, for some download flows)
 
