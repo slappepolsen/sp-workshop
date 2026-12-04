@@ -5,7 +5,10 @@ SP Workshop runs from source on macOS, Windows and Linux.
 ## 1. Install what you need
 
 - **Python 3.12** from [python.org](https://www.python.org/downloads/). During setup, tick **Add Python to PATH**. Other versions won't work.
-- **FFmpeg** from [ffmpeg.org](https://ffmpeg.org/download.html) or your package manager, also on PATH.
+- **FFmpeg (full build)**, on PATH. Burning subtitles needs a build with libass.
+  - **macOS:** `brew install ffmpeg-full`
+  - **Windows:** the "full" build from [gyan.dev](https://www.gyan.dev/ffmpeg/builds/)
+  - **Linux:** your package manager's `ffmpeg` usually includes it
 
 ## 2. Download SP Workshop
 
@@ -31,6 +34,6 @@ Prefer the terminal? See [Usage](README.md#usage) in the README.
 |---|---|
 | `python` or `pip` not found | Reinstall Python 3.12 with Add to PATH ticked, or use `py -3.12` (Windows) / `python3.12` (macOS, Linux). |
 | Wrong Python version | Delete the `.venv` folder and start again with Python 3.12. |
-| `ffmpeg` not found | Install FFmpeg and make sure it's on PATH. |
+| `ffmpeg` not found, or subtitles won't burn | Install a full FFmpeg build (see above) and make sure it's on PATH. |
 
 Back to the [README](README.md).
