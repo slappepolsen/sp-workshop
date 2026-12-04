@@ -19,8 +19,6 @@ SP Workshop was created to make international WLW / sapphic content more accessi
 	- [What the app does](#what-the-app-does)
 	- [Install](#install)
 	- [Usage](#usage)
-		- [Run from source](#run-from-source)
-		- [Pre-built app (experimental)](#pre-built-app-experimental)
 	- [Contributing](#contributing)
 	- [Heads up](#heads-up)
 	- [License](#license)
@@ -45,8 +43,6 @@ SP Workshop was created to make international WLW / sapphic content more accessi
 Pre-built apps are **experimental**; if they fail on your machine, use run-from-source instructions in [INSTALL.md](INSTALL.md).
 
 ## Usage
-
-### Run from source
 
 From the project directory:
 
@@ -77,10 +73,6 @@ python app.py
 You can also use the **launcher scripts** after dependencies are installed (see [INSTALL.md](INSTALL.md)).
 
 If `python3.12` is not available as a command, install Python 3.12 from [python.org](https://www.python.org/downloads/) and ensure it is on `PATH`, or use `py -3.12` on Windows.
-
-### Pre-built app (experimental)
-
-Download the DMG, ZIP, or tarball for your OS from **[Releases](https://github.com/slappepolsen/sp-workshop/releases)**. Details, filenames, and Gatekeeper / SmartScreen notes are in **[INSTALL.md](INSTALL.md#pre-built-app-experimental)**.
 
 ## Contributing
 
